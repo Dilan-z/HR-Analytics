@@ -6,15 +6,11 @@ Historical HR data stored in CSV format was cleaned and transformed using Python
 
 ✅ Key Performance Indicators (KPIs)
 
-The dashboard highlights the following key metrics to track organizational health:
-
-Total Employees – Total number of employees included in the dataset.
-
-Attrition Count – Total number of employees who have left the company.
-
-Attrition Rate (%) – The percentage of the workforce that has left the organization.
-
-Active Employees – Total number of employees currently working in the company.
+1) The dashboard highlights the following key metrics to track organizational health:
+2) Total Employees – Total number of employees included in the dataset.
+3) Attrition Count – Total number of employees who have left the company.
+4) Attrition Rate (%) – The percentage of the workforce that has left the organization.
+5) Active Employees – Total number of employees currently working in the company.
 
 🔍 Main Areas of Analysis
 
@@ -44,13 +40,10 @@ This Power BI dashboard provides a clear overview of workforce dynamics and empl
 
 💡 Learning Outcomes
 
-Data Cleaning and Transformation: Handled null values and prepared CSV data using Pandas.
-
-KPI Identification: Defined critical HR metrics like Attrition Rate using DAX.
-
-Interactive Dashboard Creation: Developed professional visuals in Power BI.
-
-Demographic Trend Analysis: Identified patterns between age, education, and job stability.
+1) Data Cleaning and Transformation: Handled null values and prepared CSV data using Pandas.
+2) KPI Identification: Defined critical HR metrics like Attrition Rate using DAX.
+3) Interactive Dashboard Creation: Developed professional visuals in Power BI.
+4) Demographic Trend Analysis: Identified patterns between age, education, and job stability.
 
 🛠️ Tools & Technologies Used
 
