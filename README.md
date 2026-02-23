@@ -1,4 +1,5 @@
 📊 HR Analytics – Employee Attrition Dashboard Summary
+
 The HR Analytics Project focuses on analyzing employee data to understand the factors influencing Employee Attrition. The main objective of this analysis is to identify patterns in why employees leave, evaluate department-wise performance, and understand the impact of education and job roles on workforce stability.
 
 Historical HR data stored in CSV format was cleaned and transformed using Python (Pandas) and presented through an interactive Power BI dashboard to support data driven HR decision making.
@@ -43,6 +44,6 @@ Interactive Dashboard Creation: Developed professional visuals in Power BI.
 Demographic Trend Analysis: Identified patterns between age, education, and job stability.
 
 🛠️ Tools & Technologies Used
-Python (Pandas) – Data Preprocessing and Cleaning.
 
-Power BI – Data Visualization & Dashboard Development.
+1) Python (Pandas) – Data Preprocessing and Cleaning.
+2) Power BI – Data Visualization & Dashboard Development.
